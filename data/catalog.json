@@ -4288,5 +4288,340 @@
       }
     ],
     "coverPhoto": "images/rgv-0120-front.webp"
+  },
+  {
+    "id": "rgv-0121",
+    "title": "Ski Paradise with Snowboard",
+    "platform": "Super Famicom",
+    "year": 1994,
+    "genre": "Deportes",
+    "region": "Japón · NTSC-J",
+    "format": "Cartucho suelto",
+    "status": "En colección",
+    "condition": "Usado; evaluación visual. Funcionamiento y contactos sin comprobar.",
+    "description": "Cartucho suelto SHVC-XS; frontal y trasera visibles. No se han aportado caja ni manual; incompleto. Marcas leves de uso. Valoración provisional indicada por el propietario; funcionamiento sin comprobar.",
+    "color": "#3c8f6e",
+    "marketValue": 5,
+    "marketMin": 5,
+    "marketMax": 5,
+    "valuationDate": "2026-11-29",
+    "photos": [
+      {
+        "src": "images/rgv-0121-cart-front.webp",
+        "label": "Frontal del cartucho",
+        "kind": "extras"
+      },
+      {
+        "src": "images/rgv-0121-cart-back.webp",
+        "label": "Trasera del cartucho",
+        "kind": "extras"
+      }
+    ],
+    "coverPhoto": null
+  },
+  {
+    "id": "rgv-0122",
+    "title": "Super Puyo Puyo 2",
+    "platform": "Super Famicom",
+    "year": 1995,
+    "genre": "Puzle",
+    "region": "Japón · NTSC-J",
+    "format": "Cartucho suelto",
+    "status": "En colección",
+    "condition": "Usado; evaluación visual. Funcionamiento y contactos sin comprobar.",
+    "description": "Cartucho suelto Super Puyo Puyo Tsū, SHVC-AXPJ-JPN; frontal y trasera visibles. No se han aportado caja ni manual; incompleto. Marcas de uso. Valoración provisional indicada por el propietario; funcionamiento sin comprobar.",
+    "color": "#3c8f6e",
+    "marketValue": 6,
+    "marketMin": 6,
+    "marketMax": 6,
+    "valuationDate": "2026-11-29",
+    "photos": [
+      {
+        "src": "images/rgv-0122-cart-front.webp",
+        "label": "Frontal del cartucho",
+        "kind": "extras"
+      },
+      {
+        "src": "images/rgv-0122-cart-back.webp",
+        "label": "Trasera del cartucho",
+        "kind": "extras"
+      }
+    ],
+    "coverPhoto": null
+  },
+  {
+    "id": "rgv-0123",
+    "title": "Yu Yu Hakusho 2",
+    "platform": "Super Famicom",
+    "year": 1994,
+    "genre": "Lucha",
+    "region": "Japón · NTSC-J",
+    "format": "Cartucho suelto",
+    "status": "En colección",
+    "condition": "Usado; evaluación visual. Funcionamiento y contactos sin comprobar.",
+    "description": "Cartucho suelto Yu Yu Hakusho 2: Kakutō no Shō, SHVC-Y2. No se han aportado caja ni manual; incompleto. Trasera con suciedad y señales de envejecimiento. Valoración provisional indicada por el propietario; funcionamiento sin comprobar.",
+    "color": "#3c8f6e",
+    "marketValue": 7,
+    "marketMin": 7,
+    "marketMax": 7,
+    "valuationDate": "2026-11-29",
+    "photos": [
+      {
+        "src": "images/rgv-0123-cart-front.webp",
+        "label": "Frontal del cartucho",
+        "kind": "extras"
+      },
+      {
+        "src": "images/rgv-0123-cart-back.webp",
+        "label": "Trasera del cartucho",
+        "kind": "extras"
+      }
+    ],
+    "coverPhoto": null
+  },
+  {
+    "id": "rgv-0124",
+    "title": "Enduro Racer",
+    "platform": "Sega Master System",
+    "year": 1987,
+    "genre": "Conducción",
+    "region": "Europa · PAL",
+    "format": "Cartucho físico",
+    "status": "En colección",
+    "condition": "Usado; evaluación visual. Funcionamiento y contactos sin comprobar.",
+    "description": "Caja y cartucho visibles, sin manual: incompleto. Señales de uso en caja y cartucho. Valoración provisional indicada por el propietario; funcionamiento sin comprobar.",
+    "color": "#3c8f6e",
+    "marketValue": 12,
+    "marketMin": 12,
+    "marketMax": 12,
+    "valuationDate": "2026-11-29",
+    "photos": [
+      {
+        "src": "images/rgv-0124-front.webp",
+        "label": "Frontal de caja cerrada",
+        "kind": "front"
+      },
+      {
+        "src": "images/rgv-0124-back.webp",
+        "label": "Contraportada",
+        "kind": "back"
+      },
+      {
+        "src": "images/rgv-0124-inside.webp",
+        "label": "Interior y contenido visible",
+        "kind": "inside"
+      }
+    ],
+    "coverPhoto": "images/rgv-0124-front.webp"
+  },
+  {
+    "id": "rgv-0125",
+    "title": "World Grand Prix",
+    "platform": "Sega Master System",
+    "year": 1986,
+    "genre": "Conducción",
+    "region": "Europa · PAL",
+    "format": "Cartucho físico",
+    "status": "En colección",
+    "condition": "Usado; evaluación visual. Funcionamiento y contactos sin comprobar.",
+    "description": "Caja y cartucho visibles, sin manual: incompleto. Caja con marcas y desgaste. Valoración provisional indicada por el propietario; funcionamiento sin comprobar.",
+    "color": "#3c8f6e",
+    "marketValue": 8,
+    "marketMin": 8,
+    "marketMax": 8,
+    "valuationDate": "2026-11-29",
+    "photos": [
+      {
+        "src": "images/rgv-0125-front.webp",
+        "label": "Frontal de caja cerrada",
+        "kind": "front"
+      },
+      {
+        "src": "images/rgv-0125-back.webp",
+        "label": "Contraportada",
+        "kind": "back"
+      },
+      {
+        "src": "images/rgv-0125-inside.webp",
+        "label": "Interior y contenido visible",
+        "kind": "inside"
+      }
+    ],
+    "coverPhoto": "images/rgv-0125-front.webp"
+  },
+  {
+    "id": "rgv-0126",
+    "title": "Rise of the Robots",
+    "platform": "Sega Mega Drive",
+    "year": 1994,
+    "genre": "Lucha",
+    "region": "Europa · PAL",
+    "format": "Cartucho físico",
+    "status": "En colección",
+    "condition": "Usado; evaluación visual. Funcionamiento y contactos sin comprobar.",
+    "description": "Caja y cartucho visibles, sin manual: incompleto. Uso y roces en la carátula. Valoración provisional indicada por el propietario; funcionamiento sin comprobar.",
+    "color": "#3c8f6e",
+    "marketValue": 10,
+    "marketMin": 10,
+    "marketMax": 10,
+    "valuationDate": "2026-11-29",
+    "photos": [
+      {
+        "src": "images/rgv-0126-front.webp",
+        "label": "Frontal de caja cerrada",
+        "kind": "front"
+      },
+      {
+        "src": "images/rgv-0126-back.webp",
+        "label": "Contraportada",
+        "kind": "back"
+      },
+      {
+        "src": "images/rgv-0126-inside.webp",
+        "label": "Interior y contenido visible",
+        "kind": "inside"
+      }
+    ],
+    "coverPhoto": "images/rgv-0126-front.webp"
+  },
+  {
+    "id": "rgv-0127",
+    "title": "European Club Soccer",
+    "platform": "Sega Mega Drive",
+    "year": 1992,
+    "genre": "Deportes",
+    "region": "Europa · PAL",
+    "format": "Cartucho físico",
+    "status": "En colección",
+    "condition": "Usado; evaluación visual. Funcionamiento y contactos sin comprobar.",
+    "description": "Caja, cartucho y manual visibles: completo en componentes principales. Roce en el borde inferior de la carátula. Valoración provisional indicada por el propietario; funcionamiento sin comprobar.",
+    "color": "#3c8f6e",
+    "marketValue": 10,
+    "marketMin": 10,
+    "marketMax": 10,
+    "valuationDate": "2026-11-29",
+    "photos": [
+      {
+        "src": "images/rgv-0127-front.webp",
+        "label": "Frontal de caja cerrada",
+        "kind": "front"
+      },
+      {
+        "src": "images/rgv-0127-back.webp",
+        "label": "Contraportada",
+        "kind": "back"
+      },
+      {
+        "src": "images/rgv-0127-inside.webp",
+        "label": "Interior y contenido visible",
+        "kind": "inside"
+      }
+    ],
+    "coverPhoto": "images/rgv-0127-front.webp"
+  },
+  {
+    "id": "rgv-0128",
+    "title": "Pete Sampras Tennis",
+    "platform": "Sega Mega Drive",
+    "year": 1994,
+    "genre": "Deportes",
+    "region": "Francia · PAL",
+    "format": "Cartucho físico",
+    "status": "En colección",
+    "condition": "Usado; evaluación visual. Funcionamiento y contactos sin comprobar.",
+    "description": "Caja, cartucho J-Cart con dos conexiones adicionales para mandos y manual multilingüe con español; completo en componentes principales. Carátula en francés con marcas de uso. Valoración provisional indicada por el propietario; funcionamiento sin comprobar.",
+    "color": "#3c8f6e",
+    "marketValue": 15,
+    "marketMin": 15,
+    "marketMax": 15,
+    "valuationDate": "2026-11-29",
+    "photos": [
+      {
+        "src": "images/rgv-0128-front.webp",
+        "label": "Frontal de caja cerrada",
+        "kind": "front"
+      },
+      {
+        "src": "images/rgv-0128-back.webp",
+        "label": "Contraportada",
+        "kind": "back"
+      },
+      {
+        "src": "images/rgv-0128-inside.webp",
+        "label": "Interior y contenido visible",
+        "kind": "inside"
+      }
+    ],
+    "coverPhoto": "images/rgv-0128-front.webp"
+  },
+  {
+    "id": "rgv-0129",
+    "title": "Winter Olympics",
+    "platform": "Sega Master System",
+    "year": 1994,
+    "genre": "Deportes",
+    "region": "Alemania · PAL · edición limitada",
+    "format": "Cartucho físico",
+    "status": "En colección",
+    "condition": "Usado; evaluación visual. Funcionamiento y contactos sin comprobar.",
+    "description": "Caja, cartucho y manual visibles. La portada anuncia un folleto conmemorativo especial, pero no se distingue por separado en la fotografía; su presencia no está confirmada. Residuos de etiqueta en contraportada. Valoración provisional indicada por el propietario; funcionamiento sin comprobar.",
+    "color": "#3c8f6e",
+    "marketValue": 15,
+    "marketMin": 15,
+    "marketMax": 15,
+    "valuationDate": "2026-11-29",
+    "photos": [
+      {
+        "src": "images/rgv-0129-front.webp",
+        "label": "Frontal de caja cerrada",
+        "kind": "front"
+      },
+      {
+        "src": "images/rgv-0129-back.webp",
+        "label": "Contraportada",
+        "kind": "back"
+      },
+      {
+        "src": "images/rgv-0129-inside.webp",
+        "label": "Interior y contenido visible",
+        "kind": "inside"
+      }
+    ],
+    "coverPhoto": "images/rgv-0129-front.webp"
+  },
+  {
+    "id": "rgv-0130",
+    "title": "MERCS",
+    "platform": "Sega Master System",
+    "year": 1991,
+    "genre": "Acción",
+    "region": "Europa · PAL",
+    "format": "Cartucho físico",
+    "status": "En colección",
+    "condition": "Usado; evaluación visual. Funcionamiento y contactos sin comprobar.",
+    "description": "Caja, cartucho, manual y folleto publicitario Sega visibles: completo en componentes principales. Conserva etiqueta histórica de 5.900 pesetas y pegatina Sega en la contraportada. Valoración provisional indicada por el propietario; funcionamiento sin comprobar.",
+    "color": "#3c8f6e",
+    "marketValue": 30,
+    "marketMin": 30,
+    "marketMax": 30,
+    "valuationDate": "2026-11-29",
+    "photos": [
+      {
+        "src": "images/rgv-0130-front.webp",
+        "label": "Frontal de caja cerrada",
+        "kind": "front"
+      },
+      {
+        "src": "images/rgv-0130-back.webp",
+        "label": "Contraportada",
+        "kind": "back"
+      },
+      {
+        "src": "images/rgv-0130-inside.webp",
+        "label": "Interior y contenido visible",
+        "kind": "inside"
+      }
+    ],
+    "coverPhoto": "images/rgv-0130-front.webp"
   }
 ]

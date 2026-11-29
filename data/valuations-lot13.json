@@ -1,0 +1,101 @@
+{
+  "batch": "13",
+  "valuationDate": "2026-11-29",
+  "currency": "EUR",
+  "total": 118,
+  "previousTotal": 1349,
+  "collectionTotal": 1467,
+  "method": "Valores provisionales facilitados por el propietario; sin revisión de mercado independiente.",
+  "items": [
+    {
+      "itemId": "rgv-0121",
+      "title": "Ski Paradise with Snowboard",
+      "estimatedValue": 5,
+      "valuationDate": "2026-11-29",
+      "confidence": "baja",
+      "provisional": true,
+      "method": "Valor facilitado por el propietario; no se ha verificado de forma independiente."
+    },
+    {
+      "itemId": "rgv-0122",
+      "title": "Super Puyo Puyo 2",
+      "estimatedValue": 6,
+      "valuationDate": "2026-11-29",
+      "confidence": "baja",
+      "provisional": true,
+      "method": "Valor facilitado por el propietario; no se ha verificado de forma independiente."
+    },
+    {
+      "itemId": "rgv-0123",
+      "title": "Yu Yu Hakusho 2",
+      "estimatedValue": 7,
+      "valuationDate": "2026-11-29",
+      "confidence": "baja",
+      "provisional": true,
+      "method": "Valor facilitado por el propietario; no se ha verificado de forma independiente."
+    },
+    {
+      "itemId": "rgv-0124",
+      "title": "Enduro Racer",
+      "estimatedValue": 12,
+      "valuationDate": "2026-11-29",
+      "confidence": "baja",
+      "provisional": true,
+      "method": "Valor facilitado por el propietario; no se ha verificado de forma independiente."
+    },
+    {
+      "itemId": "rgv-0125",
+      "title": "World Grand Prix",
+      "estimatedValue": 8,
+      "valuationDate": "2026-11-29",
+      "confidence": "baja",
+      "provisional": true,
+      "method": "Valor facilitado por el propietario; no se ha verificado de forma independiente."
+    },
+    {
+      "itemId": "rgv-0126",
+      "title": "Rise of the Robots",
+      "estimatedValue": 10,
+      "valuationDate": "2026-11-29",
+      "confidence": "baja",
+      "provisional": true,
+      "method": "Valor facilitado por el propietario; no se ha verificado de forma independiente."
+    },
+    {
+      "itemId": "rgv-0127",
+      "title": "European Club Soccer",
+      "estimatedValue": 10,
+      "valuationDate": "2026-11-29",
+      "confidence": "baja",
+      "provisional": true,
+      "method": "Valor facilitado por el propietario; no se ha verificado de forma independiente."
+    },
+    {
+      "itemId": "rgv-0128",
+      "title": "Pete Sampras Tennis",
+      "estimatedValue": 15,
+      "valuationDate": "2026-11-29",
+      "confidence": "baja",
+      "provisional": true,
+      "method": "Valor facilitado por el propietario; no se ha verificado de forma independiente."
+    },
+    {
+      "itemId": "rgv-0129",
+      "title": "Winter Olympics",
+      "estimatedValue": 15,
+      "valuationDate": "2026-11-29",
+      "confidence": "baja",
+      "provisional": true,
+      "method": "Valor facilitado por el propietario; no se ha verificado de forma independiente."
+    },
+    {
+      "itemId": "rgv-0130",
+      "title": "MERCS",
+      "estimatedValue": 30,
+      "valuationDate": "2026-11-29",
+      "confidence": "baja",
+      "provisional": true,
+      "method": "Valor facilitado por el propietario; no se ha verificado de forma independiente."
+    }
+  ]
+}

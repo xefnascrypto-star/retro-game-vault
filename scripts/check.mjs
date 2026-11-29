@@ -45,8 +45,8 @@ for (const asset of ['styles.css','app.js','data/catalog.json']) await readFile(
 assert(html.includes('lang="es"') && html.includes('name="viewport"'));
 console.log(`OK: ${games.length} public records; unique IDs, strict field allowlist, local assets and safe text rendering.`);
 
-assert.equal(games.length,120); assert.equal(games.reduce((n,g)=>n+g.marketValue,0),1351);
-assert.equal(games.reduce((n,g)=>n+g.photos.length,0),378);
+assert.equal(games.length,130); assert.equal(games.reduce((n,g)=>n+g.marketValue,0),1469);
+assert.equal(games.reduce((n,g)=>n+g.photos.length,0),405);
 for (const game of games.slice(10,100)) {
  const sealed=['rgv-0045','rgv-0046','rgv-0047'].includes(game.id);
  assert.deepEqual(game.photos.map(p=>p.kind),sealed?['front','back']:['front','back','inside'],'Gallery must match available original photographs');
@@ -82,6 +82,8 @@ const lot10=JSON.parse(await readFile("data/valuations-lot10.json","utf8")); ass
 
 const lot11=JSON.parse(await readFile("data/valuations-lot11.json","utf8")); assert.equal(lot11.items.length,10);assert.equal(lot11.items.reduce((s,v)=>s+v.estimatedValue,0),lot11.total);for(const v of lot11.items){const g=games.find(g=>g.id===v.itemId);assert(g && g.marketValue===v.estimatedValue && g.marketMin===v.rangeMin && g.marketMax===v.rangeMax && v.sources.length);}
 
-const lot12=JSON.parse(await readFile("data/valuations-lot12.json","utf8")); assert.equal(lot12.items.length,10); assert.equal(lot12.items.reduce((s,v)=>s+v.estimatedValue,0),lot12.total); for(const v of lot12.items){const g=games.find(g=>g.id===v.itemId);assert(g && g.marketValue===v.estimatedValue && v.sources.length);} assert.equal(games.slice(110).reduce((s,g)=>s+g.photos.length,0),32); assert.match(games.find(g=>g.id==="rgv-0116").description,/incompleto/i);
+const lot12=JSON.parse(await readFile("data/valuations-lot12.json","utf8")); assert.equal(lot12.items.length,10); assert.equal(lot12.items.reduce((s,v)=>s+v.estimatedValue,0),lot12.total); for(const v of lot12.items){const g=games.find(g=>g.id===v.itemId);assert(g && g.marketValue===v.estimatedValue && v.sources.length);} assert.equal(games.slice(110,120).reduce((s,g)=>s+g.photos.length,0),32); assert.match(games.find(g=>g.id==="rgv-0116").description,/incompleto/i);
 const mappings=JSON.parse(await readFile('data/market-mappings.json','utf8'));const reviews=JSON.parse(await readFile('data/market-reviews.json','utf8')).reviews;assert.equal(new Set(mappings.map(x=>x.id)).size,mappings.length);for(const m of mappings){assert(games.some(g=>g.id===m.id && g.title===m.title));assert(m.factor>0&&m.factor<=1&&m.reason);}
 for(const [i,r] of reviews.entries()){assert(Number.isFinite(r.total)&&r.total===Object.values(r.members).reduce((a,b)=>a+b,0));assert(r.verified>0);for(const [id,p] of Object.entries(r.prices)){assert(mappings.some(m=>m.id===id));assert(p.url.startsWith('https://gamepricefeed.com/game/'));assert(['good','high'].includes(p.confidence)&&p.sales>=5&&p.value>0);}if(i===0){assert.equal(r.marketChange,null);assert.equal(r.acquisitions,null);}else{const old=reviews[i-1].members;const market=Object.keys(r.members).filter(k=>Object.hasOwn(old,k)).reduce((s,k)=>s+r.members[k]-old[k],0);const inventory=Object.keys(r.members).filter(k=>!Object.hasOwn(old,k)).reduce((s,k)=>s+r.members[k],0)-Object.keys(old).filter(k=>!Object.hasOwn(r.members,k)).reduce((s,k)=>s+old[k],0);assert.equal(r.marketChange,market);assert.equal(r.acquisitions,inventory);}}
+
+const lot13=JSON.parse(await readFile("data/valuations-lot13.json","utf8"));assert.equal(lot13.items.length,10);assert.equal(lot13.items.reduce((s,v)=>s+v.estimatedValue,0),118);assert.equal(games.slice(120).reduce((s,g)=>s+g.photos.length,0),27);for(const v of lot13.items)assert.equal(games.find(g=>g.id===v.itemId).marketValue,v.estimatedValue);
