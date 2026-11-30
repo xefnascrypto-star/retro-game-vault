@@ -1,0 +1,101 @@
+{
+  "batch": "14",
+  "valuationDate": "2026-11-30",
+  "currency": "EUR",
+  "total": 207,
+  "previousTotal": 1467,
+  "collectionTotal": 1674,
+  "method": "Valores provisionales indicados por el propietario; ejemplares distintos conservados.",
+  "items": [
+    {
+      "itemId": "rgv-0131",
+      "title": "Pinocchio",
+      "estimatedValue": 30,
+      "valuationDate": "2026-11-30",
+      "confidence": "baja",
+      "provisional": true,
+      "method": "Valor provisional facilitado por el propietario."
+    },
+    {
+      "itemId": "rgv-0132",
+      "title": "Super Mario Collection",
+      "estimatedValue": 20,
+      "valuationDate": "2026-11-30",
+      "confidence": "baja",
+      "provisional": true,
+      "method": "Valor provisional facilitado por el propietario."
+    },
+    {
+      "itemId": "rgv-0133",
+      "title": "Derby Stallion 96",
+      "estimatedValue": 10,
+      "valuationDate": "2026-11-30",
+      "confidence": "baja",
+      "provisional": true,
+      "method": "Valor provisional facilitado por el propietario."
+    },
+    {
+      "itemId": "rgv-0134",
+      "title": "Super Donkey Kong",
+      "estimatedValue": 25,
+      "valuationDate": "2026-11-30",
+      "confidence": "baja",
+      "provisional": true,
+      "method": "Valor provisional facilitado por el propietario."
+    },
+    {
+      "itemId": "rgv-0135",
+      "title": "Super Donkey Kong 2",
+      "estimatedValue": 25,
+      "valuationDate": "2026-11-30",
+      "confidence": "baja",
+      "provisional": true,
+      "method": "Valor provisional facilitado por el propietario."
+    },
+    {
+      "itemId": "rgv-0136",
+      "title": "Super Donkey Kong 3",
+      "estimatedValue": 30,
+      "valuationDate": "2026-11-30",
+      "confidence": "baja",
+      "provisional": true,
+      "method": "Valor provisional facilitado por el propietario."
+    },
+    {
+      "itemId": "rgv-0137",
+      "title": "Pachinko Monogatari 2: Nagoya Shachihoko no Teiou",
+      "estimatedValue": 12,
+      "valuationDate": "2026-11-30",
+      "confidence": "baja",
+      "provisional": true,
+      "method": "Valor provisional facilitado por el propietario."
+    },
+    {
+      "itemId": "rgv-0138",
+      "title": "Dragon Ball Z: Super Butouden 3",
+      "estimatedValue": 20,
+      "valuationDate": "2026-11-30",
+      "confidence": "baja",
+      "provisional": true,
+      "method": "Valor provisional facilitado por el propietario."
+    },
+    {
+      "itemId": "rgv-0139",
+      "title": "Dragon Ball Z: Super Butouden 2",
+      "estimatedValue": 15,
+      "valuationDate": "2026-11-30",
+      "confidence": "baja",
+      "provisional": true,
+      "method": "Valor provisional facilitado por el propietario."
+    },
+    {
+      "itemId": "rgv-0140",
+      "title": "Dragon Ball Z: Super Butouden",
+      "estimatedValue": 20,
+      "valuationDate": "2026-11-30",
+      "confidence": "baja",
+      "provisional": true,
+      "method": "Valor provisional facilitado por el propietario."
+    }
+  ]
+}

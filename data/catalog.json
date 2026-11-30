@@ -4623,5 +4623,355 @@
       }
     ],
     "coverPhoto": "images/rgv-0130-front.webp"
+  },
+  {
+    "id": "rgv-0131",
+    "title": "Pinocchio",
+    "platform": "Super Famicom",
+    "year": 1996,
+    "genre": "Plataformas",
+    "region": "Japón · NTSC-J",
+    "format": "Cartucho físico",
+    "status": "En colección",
+    "condition": "Usado; evaluación visual. Funcionamiento y contactos sin comprobar.",
+    "description": "Caja y cartucho visibles; no se ve el manual. Caja con desgaste y desgarro en esquina. Manual no confirmado; no se clasifica como completo. Editorial: Capcom. Referencia: SHVC-ACGJ-JPN. JAN: 4976219144414. Valoración provisional facilitada por el propietario; funcionamiento sin comprobar.",
+    "color": "#3c8f6e",
+    "marketValue": 30,
+    "marketMin": 30,
+    "marketMax": 30,
+    "valuationDate": "2026-11-30",
+    "photos": [
+      {
+        "src": "images/rgv-0131-front.webp",
+        "label": "Frontal de caja cerrada",
+        "kind": "front"
+      },
+      {
+        "src": "images/rgv-0131-back.webp",
+        "label": "Contraportada",
+        "kind": "back"
+      },
+      {
+        "src": "images/rgv-0131-inside.webp",
+        "label": "Interior y contenido visible",
+        "kind": "inside"
+      }
+    ],
+    "coverPhoto": "images/rgv-0131-front.webp"
+  },
+  {
+    "id": "rgv-0132",
+    "title": "Super Mario Collection",
+    "platform": "Super Famicom",
+    "year": 1993,
+    "genre": "Plataformas",
+    "region": "Japón · NTSC-J",
+    "format": "Cartucho físico",
+    "status": "En colección",
+    "condition": "Usado; evaluación visual. Funcionamiento y contactos sin comprobar.",
+    "description": "Caja y cartucho visibles; no se ve el manual. Etiqueta y anotación en la trasera. Manual no confirmado; no se clasifica como completo. Editorial: Nintendo. Referencia: SHVC-4M. JAN: 4902370501728. Valoración provisional facilitada por el propietario; funcionamiento sin comprobar.",
+    "color": "#3c8f6e",
+    "marketValue": 20,
+    "marketMin": 20,
+    "marketMax": 20,
+    "valuationDate": "2026-11-30",
+    "photos": [
+      {
+        "src": "images/rgv-0132-front.webp",
+        "label": "Frontal de caja cerrada",
+        "kind": "front"
+      },
+      {
+        "src": "images/rgv-0132-back.webp",
+        "label": "Contraportada",
+        "kind": "back"
+      },
+      {
+        "src": "images/rgv-0132-inside.webp",
+        "label": "Interior y contenido visible",
+        "kind": "inside"
+      }
+    ],
+    "coverPhoto": "images/rgv-0132-front.webp"
+  },
+  {
+    "id": "rgv-0133",
+    "title": "Derby Stallion 96",
+    "platform": "Super Famicom",
+    "year": 1996,
+    "genre": "Simulación",
+    "region": "Japón · NTSC-J",
+    "format": "Cartucho físico",
+    "status": "En colección",
+    "condition": "Usado; evaluación visual. Funcionamiento y contactos sin comprobar.",
+    "description": "Caja, cartucho, manual, soporte y folleto visibles. Ejemplar distinto del cartucho suelto rgv-0110, confirmado por el propietario. CIB: caja, cartucho y manual visibles. Editorial: ASCII. Referencia: SHVC-ZDBJ-JPN. JAN: 4988606100958. Valoración provisional facilitada por el propietario; funcionamiento sin comprobar.",
+    "color": "#3c8f6e",
+    "marketValue": 10,
+    "marketMin": 10,
+    "marketMax": 10,
+    "valuationDate": "2026-11-30",
+    "photos": [
+      {
+        "src": "images/rgv-0133-front.webp",
+        "label": "Frontal de caja cerrada",
+        "kind": "front"
+      },
+      {
+        "src": "images/rgv-0133-back.webp",
+        "label": "Contraportada",
+        "kind": "back"
+      },
+      {
+        "src": "images/rgv-0133-inside.webp",
+        "label": "Interior y contenido visible",
+        "kind": "inside"
+      }
+    ],
+    "coverPhoto": "images/rgv-0133-front.webp"
+  },
+  {
+    "id": "rgv-0134",
+    "title": "Super Donkey Kong",
+    "platform": "Super Famicom",
+    "year": 1994,
+    "genre": "Plataformas",
+    "region": "Japón · NTSC-J",
+    "format": "Cartucho físico",
+    "status": "En colección",
+    "condition": "Usado; evaluación visual. Funcionamiento y contactos sin comprobar.",
+    "description": "Caja, cartucho, manual y soporte visibles; completo en componentes principales. CIB: caja, cartucho y manual visibles. Editorial: Nintendo. Referencia: SHVC-8X. JAN: 4902370502114. Valoración provisional facilitada por el propietario; funcionamiento sin comprobar.",
+    "color": "#3c8f6e",
+    "marketValue": 25,
+    "marketMin": 25,
+    "marketMax": 25,
+    "valuationDate": "2026-11-30",
+    "photos": [
+      {
+        "src": "images/rgv-0134-front.webp",
+        "label": "Frontal de caja cerrada",
+        "kind": "front"
+      },
+      {
+        "src": "images/rgv-0134-back.webp",
+        "label": "Contraportada",
+        "kind": "back"
+      },
+      {
+        "src": "images/rgv-0134-inside.webp",
+        "label": "Interior y contenido visible",
+        "kind": "inside"
+      }
+    ],
+    "coverPhoto": "images/rgv-0134-front.webp"
+  },
+  {
+    "id": "rgv-0135",
+    "title": "Super Donkey Kong 2",
+    "platform": "Super Famicom",
+    "year": 1995,
+    "genre": "Plataformas",
+    "region": "Japón · NTSC-J",
+    "format": "Cartucho físico",
+    "status": "En colección",
+    "condition": "Usado; evaluación visual. Funcionamiento y contactos sin comprobar.",
+    "description": "Caja, cartucho, manual y soporte visibles; completo en componentes principales. Etiqueta promocional japonesa conservada. CIB: caja, cartucho y manual visibles. Editorial: Nintendo. Referencia: SHVC-ADNJ-JPN. JAN: 4902370502336. Valoración provisional facilitada por el propietario; funcionamiento sin comprobar.",
+    "color": "#3c8f6e",
+    "marketValue": 25,
+    "marketMin": 25,
+    "marketMax": 25,
+    "valuationDate": "2026-11-30",
+    "photos": [
+      {
+        "src": "images/rgv-0135-front.webp",
+        "label": "Frontal de caja cerrada",
+        "kind": "front"
+      },
+      {
+        "src": "images/rgv-0135-back.webp",
+        "label": "Contraportada",
+        "kind": "back"
+      },
+      {
+        "src": "images/rgv-0135-inside.webp",
+        "label": "Interior y contenido visible",
+        "kind": "inside"
+      }
+    ],
+    "coverPhoto": "images/rgv-0135-front.webp"
+  },
+  {
+    "id": "rgv-0136",
+    "title": "Super Donkey Kong 3",
+    "platform": "Super Famicom",
+    "year": 1996,
+    "genre": "Plataformas",
+    "region": "Japón · NTSC-J",
+    "format": "Cartucho físico",
+    "status": "En colección",
+    "condition": "Usado; evaluación visual. Funcionamiento y contactos sin comprobar.",
+    "description": "Caja, cartucho, manual y soporte visibles; completo en componentes principales. Etiquetas comerciales en caja. CIB: caja, cartucho y manual visibles. Editorial: Nintendo. JAN: 4902370502879. Valoración provisional facilitada por el propietario; funcionamiento sin comprobar.",
+    "color": "#3c8f6e",
+    "marketValue": 30,
+    "marketMin": 30,
+    "marketMax": 30,
+    "valuationDate": "2026-11-30",
+    "photos": [
+      {
+        "src": "images/rgv-0136-front.webp",
+        "label": "Frontal de caja cerrada",
+        "kind": "front"
+      },
+      {
+        "src": "images/rgv-0136-back.webp",
+        "label": "Contraportada",
+        "kind": "back"
+      },
+      {
+        "src": "images/rgv-0136-inside.webp",
+        "label": "Interior y contenido visible",
+        "kind": "inside"
+      }
+    ],
+    "coverPhoto": "images/rgv-0136-front.webp"
+  },
+  {
+    "id": "rgv-0137",
+    "title": "Pachinko Monogatari 2: Nagoya Shachihoko no Teiou",
+    "platform": "Super Famicom",
+    "year": 1995,
+    "genre": "Simulación",
+    "region": "Japón · NTSC-J",
+    "format": "Cartucho físico",
+    "status": "En colección",
+    "condition": "Usado; evaluación visual. Funcionamiento y contactos sin comprobar.",
+    "description": "Caja, cartucho, manual y soporte visibles; completo en componentes principales. CIB: caja, cartucho y manual visibles. Editorial: KSS. Referencia: SHVC-P-A2PJ-JPN. JAN: 4988262300167. Valoración provisional facilitada por el propietario; funcionamiento sin comprobar.",
+    "color": "#3c8f6e",
+    "marketValue": 12,
+    "marketMin": 12,
+    "marketMax": 12,
+    "valuationDate": "2026-11-30",
+    "photos": [
+      {
+        "src": "images/rgv-0137-front.webp",
+        "label": "Frontal de caja cerrada",
+        "kind": "front"
+      },
+      {
+        "src": "images/rgv-0137-back.webp",
+        "label": "Contraportada",
+        "kind": "back"
+      },
+      {
+        "src": "images/rgv-0137-inside.webp",
+        "label": "Interior y contenido visible",
+        "kind": "inside"
+      }
+    ],
+    "coverPhoto": "images/rgv-0137-front.webp"
+  },
+  {
+    "id": "rgv-0138",
+    "title": "Dragon Ball Z: Super Butouden 3",
+    "platform": "Super Famicom",
+    "year": 1994,
+    "genre": "Lucha",
+    "region": "Japón · NTSC-J",
+    "format": "Cartucho físico",
+    "status": "En colección",
+    "condition": "Usado; evaluación visual. Funcionamiento y contactos sin comprobar.",
+    "description": "Caja, cartucho, manual y soporte visibles; completo en componentes principales. CIB: caja, cartucho y manual visibles. Editorial: Bandai. JAN: 4902425448800. Valoración provisional facilitada por el propietario; funcionamiento sin comprobar.",
+    "color": "#3c8f6e",
+    "marketValue": 20,
+    "marketMin": 20,
+    "marketMax": 20,
+    "valuationDate": "2026-11-30",
+    "photos": [
+      {
+        "src": "images/rgv-0138-front.webp",
+        "label": "Frontal de caja cerrada",
+        "kind": "front"
+      },
+      {
+        "src": "images/rgv-0138-back.webp",
+        "label": "Contraportada",
+        "kind": "back"
+      },
+      {
+        "src": "images/rgv-0138-inside.webp",
+        "label": "Interior y contenido visible",
+        "kind": "inside"
+      }
+    ],
+    "coverPhoto": "images/rgv-0138-front.webp"
+  },
+  {
+    "id": "rgv-0139",
+    "title": "Dragon Ball Z: Super Butouden 2",
+    "platform": "Super Famicom",
+    "year": 1993,
+    "genre": "Lucha",
+    "region": "Japón · NTSC-J",
+    "format": "Cartucho físico",
+    "status": "En colección",
+    "condition": "Usado; evaluación visual. Funcionamiento y contactos sin comprobar.",
+    "description": "Caja y cartucho visibles; sin manual, incompleto. Editorial: Bandai. Referencia: SHVC-EF. JAN: 4902425420066. Valoración provisional facilitada por el propietario; funcionamiento sin comprobar.",
+    "color": "#3c8f6e",
+    "marketValue": 15,
+    "marketMin": 15,
+    "marketMax": 15,
+    "valuationDate": "2026-11-30",
+    "photos": [
+      {
+        "src": "images/rgv-0139-front.webp",
+        "label": "Frontal de caja cerrada",
+        "kind": "front"
+      },
+      {
+        "src": "images/rgv-0139-back.webp",
+        "label": "Contraportada",
+        "kind": "back"
+      },
+      {
+        "src": "images/rgv-0139-inside.webp",
+        "label": "Interior y contenido visible",
+        "kind": "inside"
+      }
+    ],
+    "coverPhoto": "images/rgv-0139-front.webp"
+  },
+  {
+    "id": "rgv-0140",
+    "title": "Dragon Ball Z: Super Butouden",
+    "platform": "Super Famicom",
+    "year": 1993,
+    "genre": "Lucha",
+    "region": "Japón · NTSC-J",
+    "format": "Cartucho físico",
+    "status": "En colección",
+    "condition": "Usado; evaluación visual. Funcionamiento y contactos sin comprobar.",
+    "description": "Caja, cartucho, manual y soporte visibles; completo en componentes principales. CIB: caja, cartucho y manual visibles. Editorial: Bandai. Referencia: SHVC-Z2. JAN: 4902425373737. Valoración provisional facilitada por el propietario; funcionamiento sin comprobar.",
+    "color": "#3c8f6e",
+    "marketValue": 20,
+    "marketMin": 20,
+    "marketMax": 20,
+    "valuationDate": "2026-11-30",
+    "photos": [
+      {
+        "src": "images/rgv-0140-front.webp",
+        "label": "Frontal de caja cerrada",
+        "kind": "front"
+      },
+      {
+        "src": "images/rgv-0140-back.webp",
+        "label": "Contraportada",
+        "kind": "back"
+      },
+      {
+        "src": "images/rgv-0140-inside.webp",
+        "label": "Interior y contenido visible",
+        "kind": "inside"
+      }
+    ],
+    "coverPhoto": "images/rgv-0140-front.webp"
   }
 ]
