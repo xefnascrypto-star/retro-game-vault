@@ -1,0 +1,187 @@
+{
+  "batch": "15",
+  "currency": "EUR",
+  "valuationDate": "2026-12-07",
+  "total": 146,
+  "previousTotal": 1674,
+  "collectionTotal": 1820,
+  "method": "Estimaciones en euros para la edición japonesa, basadas en ventas registradas por PriceCharting, contenido y desgaste visible. Los comparables en USD sirven como referencia orientativa.",
+  "items": [
+    {
+      "itemId": "rgv-0141",
+      "title": "Super Momotarō Dentetsu III",
+      "estimatedValue": 8,
+      "rangeMin": 5,
+      "rangeMax": 12,
+      "valuationDate": "2026-12-07",
+      "confidence": "baja",
+      "provisional": true,
+      "sources": [
+        {
+          "url": "https://www.pricecharting.com/game/super-famicom/super-momotarou-dentetsu-iii",
+          "evidence": "10,69 USD CIB; pocas ventas"
+        }
+      ]
+    },
+    {
+      "itemId": "rgv-0142",
+      "title": "Super Momotarō Dentetsu II",
+      "estimatedValue": 6,
+      "rangeMin": 3,
+      "rangeMax": 10,
+      "valuationDate": "2026-12-07",
+      "confidence": "baja",
+      "provisional": true,
+      "sources": [
+        {
+          "url": "https://www.pricecharting.com/game/super-famicom/super-momotarou-dentetsu-ii",
+          "evidence": "7,82 USD CIB; pocas ventas"
+        }
+      ]
+    },
+    {
+      "itemId": "rgv-0143",
+      "title": "Super Mario: Yossy Island",
+      "estimatedValue": 26,
+      "rangeMin": 23,
+      "rangeMax": 30,
+      "valuationDate": "2026-12-07",
+      "confidence": "media",
+      "provisional": true,
+      "sources": [
+        {
+          "url": "https://www.pricecharting.com/game/super-famicom/super-mario-world-2-yoshi%27s-island",
+          "evidence": "28,93 USD CIB; ventas comparables a 19,19 y 31,00 USD"
+        }
+      ]
+    },
+    {
+      "itemId": "rgv-0144",
+      "title": "Mario’s Super Picross",
+      "estimatedValue": 14,
+      "rangeMin": 11,
+      "rangeMax": 18,
+      "valuationDate": "2026-12-07",
+      "confidence": "media",
+      "provisional": true,
+      "sources": [
+        {
+          "url": "https://www.pricecharting.com/game/super-famicom/mario-no-super-picross",
+          "evidence": "16,85 USD CIB; descuento por desgaste de caja"
+        }
+      ]
+    },
+    {
+      "itemId": "rgv-0145",
+      "title": "Super Mario Kart",
+      "estimatedValue": 25,
+      "rangeMin": 22,
+      "rangeMax": 29,
+      "valuationDate": "2026-12-07",
+      "confidence": "media",
+      "provisional": true,
+      "sources": [
+        {
+          "url": "https://www.pricecharting.com/game/super-famicom/super-mario-kart",
+          "evidence": "24,49–26,14 USD CIB en la guía; venta comparable a 29,99 USD"
+        }
+      ]
+    },
+    {
+      "itemId": "rgv-0146",
+      "title": "Super Puyo Puyo",
+      "estimatedValue": 12,
+      "rangeMin": 9,
+      "rangeMax": 16,
+      "valuationDate": "2026-12-07",
+      "confidence": "media",
+      "provisional": true,
+      "sources": [
+        {
+          "url": "https://www.pricecharting.com/game/super-famicom/super-puyo-puyo",
+          "evidence": "14,24 USD CIB"
+        }
+      ]
+    },
+    {
+      "itemId": "rgv-0147",
+      "title": "Space Invaders: The Original Game",
+      "estimatedValue": 11,
+      "rangeMin": 8,
+      "rangeMax": 15,
+      "valuationDate": "2026-12-07",
+      "confidence": "media",
+      "provisional": true,
+      "sources": [
+        {
+          "url": "https://www.pricecharting.com/game/super-famicom/space-invaders",
+          "evidence": "12,99 USD CIB"
+        }
+      ]
+    },
+    {
+      "itemId": "rgv-0148",
+      "title": "Romancing SaGa 3",
+      "estimatedValue": 18,
+      "rangeMin": 15,
+      "rangeMax": 22,
+      "valuationDate": "2026-12-07",
+      "confidence": "media",
+      "provisional": true,
+      "sources": [
+        {
+          "url": "https://www.pricecharting.com/game/super-famicom/romancing-saga-3",
+          "evidence": "19,99 USD CIB; ventas comparables entre 15,99 y 25,99 USD"
+        }
+      ]
+    },
+    {
+      "itemId": "rgv-0149",
+      "title": "Ranma ½: Chōnai Gekitō-hen",
+      "estimatedValue": 8,
+      "rangeMin": 5,
+      "rangeMax": 12,
+      "valuationDate": "2026-12-07",
+      "confidence": "media",
+      "provisional": true,
+      "sources": [
+        {
+          "url": "https://www.pricecharting.com/game/super-famicom/ranma-12-chonai-gekito-hen",
+          "evidence": "9,99 USD suelto"
+        }
+      ]
+    },
+    {
+      "itemId": "rgv-0150",
+      "title": "Super Bomberman: Panic Bomber W",
+      "estimatedValue": 8,
+      "rangeMin": 5,
+      "rangeMax": 12,
+      "valuationDate": "2026-12-07",
+      "confidence": "media",
+      "provisional": true,
+      "sources": [
+        {
+          "url": "https://www.pricecharting.com/game/super-famicom/super-bomberman-panic-bomber-w",
+          "evidence": "10,42 USD suelto; valor provisional acordado"
+        }
+      ]
+    },
+    {
+      "itemId": "rgv-0151",
+      "title": "Dragon Ball Z: Super Gokūden – Totsugeki-hen",
+      "estimatedValue": 10,
+      "rangeMin": 7,
+      "rangeMax": 14,
+      "valuationDate": "2026-12-07",
+      "confidence": "media",
+      "provisional": true,
+      "sources": [
+        {
+          "url": "https://www.pricecharting.com/game/super-famicom/dragon-ball-z-super-gokuden-totsugeki-hen",
+          "evidence": "10,25 USD suelto; valor provisional acordado"
+        }
+      ]
+    }
+  ]
+}

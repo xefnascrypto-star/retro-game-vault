@@ -4973,5 +4973,375 @@
       }
     ],
     "coverPhoto": "images/rgv-0140-front.webp"
+  },
+  {
+    "id": "rgv-0141",
+    "title": "Super Momotarō Dentetsu III",
+    "platform": "Super Famicom",
+    "year": 1994,
+    "genre": "Juego de mesa",
+    "region": "Japón · NTSC-J",
+    "format": "Cartucho físico",
+    "status": "En colección",
+    "condition": "Usado; evaluación visual. Funcionamiento sin comprobar.",
+    "description": "Completo (CIB). Caja con pliegues en el frontal y roces en las esquinas. Manual, bandeja y cartucho visibles. Editorial: Hudson Soft. Referencia: SHVC-AMDJ-JPN. JAN: 4988607000684.",
+    "color": "#3c8f6e",
+    "marketValue": 8,
+    "marketMin": 5,
+    "marketMax": 12,
+    "valuationDate": "2026-12-07",
+    "photos": [
+      {
+        "src": "images/rgv-0141-front.webp",
+        "label": "Frontal de caja cerrada",
+        "kind": "front"
+      },
+      {
+        "src": "images/rgv-0141-back.webp",
+        "label": "Contraportada",
+        "kind": "back"
+      },
+      {
+        "src": "images/rgv-0141-inside.webp",
+        "label": "Interior y contenido visible",
+        "kind": "inside"
+      }
+    ],
+    "coverPhoto": "images/rgv-0141-front.webp"
+  },
+  {
+    "id": "rgv-0142",
+    "title": "Super Momotarō Dentetsu II",
+    "platform": "Super Famicom",
+    "year": 1992,
+    "genre": "Juego de mesa",
+    "region": "Japón · NTSC-J",
+    "format": "Cartucho físico",
+    "status": "En colección",
+    "condition": "Usado; evaluación visual. Funcionamiento sin comprobar.",
+    "description": "Completo (CIB). Caja con roce en bordes y esquinas y marcas en el frontal. Incluye bandeja, manual y cartucho. Editorial: Hudson Soft. Referencia: SHVC-H4. JAN de la edición: 4988607000493.",
+    "color": "#3c8f6e",
+    "marketValue": 6,
+    "marketMin": 3,
+    "marketMax": 10,
+    "valuationDate": "2026-12-07",
+    "photos": [
+      {
+        "src": "images/rgv-0142-front.webp",
+        "label": "Frontal de caja cerrada",
+        "kind": "front"
+      },
+      {
+        "src": "images/rgv-0142-back.webp",
+        "label": "Contraportada",
+        "kind": "back"
+      },
+      {
+        "src": "images/rgv-0142-inside.webp",
+        "label": "Interior y contenido visible",
+        "kind": "inside"
+      }
+    ],
+    "coverPhoto": "images/rgv-0142-front.webp"
+  },
+  {
+    "id": "rgv-0143",
+    "title": "Super Mario: Yossy Island",
+    "platform": "Super Famicom",
+    "year": 1995,
+    "genre": "Plataformas",
+    "region": "Japón · NTSC-J",
+    "format": "Cartucho físico",
+    "status": "En colección",
+    "condition": "Usado; evaluación visual. Funcionamiento sin comprobar.",
+    "description": "Completo (CIB). Caja con roces leves en cantos. Cartucho, bandeja, manual, tarjeta de consejos y hoja de advertencia visibles. Editorial: Nintendo. Referencia: SHVC-YI. JAN: 4902370502312.",
+    "color": "#3c8f6e",
+    "marketValue": 26,
+    "marketMin": 23,
+    "marketMax": 30,
+    "valuationDate": "2026-12-07",
+    "photos": [
+      {
+        "src": "images/rgv-0143-front.webp",
+        "label": "Frontal de caja cerrada",
+        "kind": "front"
+      },
+      {
+        "src": "images/rgv-0143-back.webp",
+        "label": "Contraportada",
+        "kind": "back"
+      },
+      {
+        "src": "images/rgv-0143-inside.webp",
+        "label": "Interior y contenido visible",
+        "kind": "inside"
+      }
+    ],
+    "coverPhoto": "images/rgv-0143-front.webp"
+  },
+  {
+    "id": "rgv-0144",
+    "title": "Mario’s Super Picross",
+    "platform": "Super Famicom",
+    "year": 1995,
+    "genre": "Puzle",
+    "region": "Japón · NTSC-J",
+    "format": "Cartucho físico",
+    "status": "En colección",
+    "condition": "Usado; evaluación visual. Funcionamiento sin comprobar.",
+    "description": "Completo (CIB). Caja con rozaduras, esquinas gastadas, dobleces y pegatina comercial en la trasera. Incluye cartucho, bandeja y manual. Editorial: Nintendo. Referencia: SHVC-ACXJ-JPN. JAN: 4902370502329.",
+    "color": "#3c8f6e",
+    "marketValue": 14,
+    "marketMin": 11,
+    "marketMax": 18,
+    "valuationDate": "2026-12-07",
+    "photos": [
+      {
+        "src": "images/rgv-0144-front.webp",
+        "label": "Frontal de caja cerrada",
+        "kind": "front"
+      },
+      {
+        "src": "images/rgv-0144-back.webp",
+        "label": "Contraportada",
+        "kind": "back"
+      },
+      {
+        "src": "images/rgv-0144-inside.webp",
+        "label": "Interior y contenido visible",
+        "kind": "inside"
+      }
+    ],
+    "coverPhoto": "images/rgv-0144-front.webp"
+  },
+  {
+    "id": "rgv-0145",
+    "title": "Super Mario Kart",
+    "platform": "Super Famicom",
+    "year": 1992,
+    "genre": "Carreras",
+    "region": "Japón · NTSC-J",
+    "format": "Cartucho físico",
+    "status": "En colección",
+    "condition": "Usado; evaluación visual. Funcionamiento sin comprobar.",
+    "description": "Completo (CIB). Caja con desgaste de bordes y esquinas. Cartucho, bandeja y tarjeta de controles visibles. Manual confirmado por el propietario. Editorial: Nintendo. Referencia: SHVC-MK. JAN: 4902370501575.",
+    "color": "#3c8f6e",
+    "marketValue": 25,
+    "marketMin": 22,
+    "marketMax": 29,
+    "valuationDate": "2026-12-07",
+    "photos": [
+      {
+        "src": "images/rgv-0145-front.webp",
+        "label": "Frontal de caja cerrada",
+        "kind": "front"
+      },
+      {
+        "src": "images/rgv-0145-back.webp",
+        "label": "Contraportada",
+        "kind": "back"
+      },
+      {
+        "src": "images/rgv-0145-inside.webp",
+        "label": "Interior y contenido visible",
+        "kind": "inside"
+      }
+    ],
+    "coverPhoto": "images/rgv-0145-front.webp"
+  },
+  {
+    "id": "rgv-0146",
+    "title": "Super Puyo Puyo",
+    "platform": "Super Famicom",
+    "year": 1993,
+    "genre": "Puzle",
+    "region": "Japón · NTSC-J",
+    "format": "Cartucho físico",
+    "status": "En colección",
+    "condition": "Usado; evaluación visual. Funcionamiento sin comprobar.",
+    "description": "Completo (CIB). Caja con roces en cantos y ligero desgaste en las esquinas. Manual, cartucho y bandeja visibles. Editorial: Banpresto. Referencia: SHVC-PQ. JAN: 4983164730296.",
+    "color": "#3c8f6e",
+    "marketValue": 12,
+    "marketMin": 9,
+    "marketMax": 16,
+    "valuationDate": "2026-12-07",
+    "photos": [
+      {
+        "src": "images/rgv-0146-front.webp",
+        "label": "Frontal de caja cerrada",
+        "kind": "front"
+      },
+      {
+        "src": "images/rgv-0146-back.webp",
+        "label": "Contraportada",
+        "kind": "back"
+      },
+      {
+        "src": "images/rgv-0146-inside.webp",
+        "label": "Interior y contenido visible",
+        "kind": "inside"
+      }
+    ],
+    "coverPhoto": "images/rgv-0146-front.webp"
+  },
+  {
+    "id": "rgv-0147",
+    "title": "Space Invaders: The Original Game",
+    "platform": "Super Famicom",
+    "year": 1994,
+    "genre": "Disparos",
+    "region": "Japón · NTSC-J",
+    "format": "Cartucho físico",
+    "status": "En colección",
+    "condition": "Usado; evaluación visual. Funcionamiento sin comprobar.",
+    "description": "Completo (CIB). Caja con roces, pequeñas marcas y esquina superior ligeramente doblada. Incluye bandeja, cartucho y manual. Editorial: Taito. Referencia: SHVC-IC. JAN: 4988611940020.",
+    "color": "#3c8f6e",
+    "marketValue": 11,
+    "marketMin": 8,
+    "marketMax": 15,
+    "valuationDate": "2026-12-07",
+    "photos": [
+      {
+        "src": "images/rgv-0147-front.webp",
+        "label": "Frontal de caja cerrada",
+        "kind": "front"
+      },
+      {
+        "src": "images/rgv-0147-back.webp",
+        "label": "Contraportada",
+        "kind": "back"
+      },
+      {
+        "src": "images/rgv-0147-inside.webp",
+        "label": "Interior y contenido visible",
+        "kind": "inside"
+      }
+    ],
+    "coverPhoto": "images/rgv-0147-front.webp"
+  },
+  {
+    "id": "rgv-0148",
+    "title": "Romancing SaGa 3",
+    "platform": "Super Famicom",
+    "year": 1995,
+    "genre": "Rol",
+    "region": "Japón · NTSC-J",
+    "format": "Cartucho físico",
+    "status": "En colección",
+    "condition": "Usado; evaluación visual. Funcionamiento sin comprobar.",
+    "description": "Completo (CIB). Caja con cantos rozados y marcas leves. Incluye bandeja, manual y cartucho en bolsa. Editorial: Square. Referencia: SHVC-AL3J-JPN. JAN: 4961012956029.",
+    "color": "#3c8f6e",
+    "marketValue": 18,
+    "marketMin": 15,
+    "marketMax": 22,
+    "valuationDate": "2026-12-07",
+    "photos": [
+      {
+        "src": "images/rgv-0148-front.webp",
+        "label": "Frontal de caja cerrada",
+        "kind": "front"
+      },
+      {
+        "src": "images/rgv-0148-back.webp",
+        "label": "Contraportada",
+        "kind": "back"
+      },
+      {
+        "src": "images/rgv-0148-inside.webp",
+        "label": "Interior y contenido visible",
+        "kind": "inside"
+      }
+    ],
+    "coverPhoto": "images/rgv-0148-front.webp"
+  },
+  {
+    "id": "rgv-0149",
+    "title": "Ranma ½: Chōnai Gekitō-hen",
+    "platform": "Super Famicom",
+    "year": 1992,
+    "genre": "Lucha",
+    "region": "Japón · NTSC-J",
+    "format": "Cartucho físico",
+    "status": "En colección",
+    "condition": "Usado; evaluación visual. Funcionamiento sin comprobar.",
+    "description": "Cartucho suelto. Etiqueta frontal legible y pequeñas marcas en la carcasa. Editorial: Masaya. Referencia: SHVC-RA. JAN de la edición: 4988616008008.",
+    "color": "#3c8f6e",
+    "marketValue": 8,
+    "marketMin": 5,
+    "marketMax": 12,
+    "valuationDate": "2026-12-07",
+    "photos": [
+      {
+        "src": "images/rgv-0149-front.webp",
+        "label": "Frontal del cartucho",
+        "kind": "front"
+      },
+      {
+        "src": "images/rgv-0149-back.webp",
+        "label": "Trasera del cartucho",
+        "kind": "back"
+      }
+    ],
+    "coverPhoto": "images/rgv-0149-front.webp"
+  },
+  {
+    "id": "rgv-0150",
+    "title": "Super Bomberman: Panic Bomber W",
+    "platform": "Super Famicom",
+    "year": 1995,
+    "genre": "Puzle",
+    "region": "Japón · NTSC-J",
+    "format": "Cartucho físico",
+    "status": "En colección",
+    "condition": "Usado; evaluación visual. Funcionamiento sin comprobar.",
+    "description": "Cartucho suelto. Etiqueta frontal legible, roces en carcasa y marca en la etiqueta trasera. Editorial: Hudson Soft. Referencia: SHVC-APBJ-JPN. JAN de la edición: 4988607000691.",
+    "color": "#3c8f6e",
+    "marketValue": 8,
+    "marketMin": 5,
+    "marketMax": 12,
+    "valuationDate": "2026-12-07",
+    "photos": [
+      {
+        "src": "images/rgv-0150-front.webp",
+        "label": "Frontal del cartucho",
+        "kind": "front"
+      },
+      {
+        "src": "images/rgv-0150-back.webp",
+        "label": "Trasera del cartucho",
+        "kind": "back"
+      }
+    ],
+    "coverPhoto": "images/rgv-0150-front.webp"
+  },
+  {
+    "id": "rgv-0151",
+    "title": "Dragon Ball Z: Super Gokūden – Totsugeki-hen",
+    "platform": "Super Famicom",
+    "year": 1995,
+    "genre": "Rol",
+    "region": "Japón · NTSC-J",
+    "format": "Cartucho físico",
+    "status": "En colección",
+    "condition": "Usado; evaluación visual. Funcionamiento sin comprobar.",
+    "description": "Cartucho suelto. Etiquetas legibles y marcas de uso en la carcasa. Editorial: Bandai. Referencia: SHVC-AZ5J-JPN. JAN de la edición: 4902425459288.",
+    "color": "#3c8f6e",
+    "marketValue": 10,
+    "marketMin": 7,
+    "marketMax": 14,
+    "valuationDate": "2026-12-07",
+    "photos": [
+      {
+        "src": "images/rgv-0151-front.webp",
+        "label": "Frontal del cartucho",
+        "kind": "front"
+      },
+      {
+        "src": "images/rgv-0151-back.webp",
+        "label": "Trasera del cartucho",
+        "kind": "back"
+      }
+    ],
+    "coverPhoto": "images/rgv-0151-front.webp"
   }
 ]
